@@ -1,0 +1,189 @@
+/* General Theme */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #f7fbff;
+  line-height: 1.6;
+}
+
+header {
+  background: #004aad;
+  color: white;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a.active, .nav-links li a:hover {
+  color: #ff4c4c;
+}
+
+/* Hero & Banners */
+.hero, .page-banner {
+  height: 60vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 5px black;
+}
+
+.hero-text, .page-banner h1 {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 15px;
+  background: #ff4c4c;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.btn:hover {
+  background: #e63c3c;
+}
+
+/* Sections */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 30%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Forms */
+form {
+  max-width: 600px;
+  margin: auto;
+  background: #eaf4ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+form button {
+  background: #004aad;
+  color: white;
+  border: none;
+}
+form button:hover {
+  background: #ff4c4c;
+}
+
+/* Team */
+.team {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+.team-member {
+  width: 40%;
+  text-align: center;
+}
+.team-member img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Footer */
+footer {
+  background: #004aad;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 2s;
+}
+.slide-in-left {
+  animation: slideInLeft 2s;
+}
+.slide-in-right {
+  animation: slideInRight 2s;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+@keyframes slideInLeft {
+  from {transform: translateX(-100%);}
+  to {transform: translateX(0);}
+}
+@keyframes slideInRight {
+  from {transform: translateX(100%);}
+  to {transform: translateX(0);}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cards { flex-direction: column; }
+  .card { width: 100%; }
+  .team { flex-direction: column; }
+  .team-member { width: 100%; }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment - WellSpring Family Clinic</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">WellSpring Clinic</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="bmi.html">BMI Calculator</a></li>
+        <li><a href="appointment.html" class="active">Appointment</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-banner" style="background-image:url('https://plus.unsplash.com/premium_photo-1663013439760-cb73ca606ae1?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG9jdG9yJTIwYXBwb2ludG1lbnR8ZW58MHx8MHx8fDA%3D');">
+    <h1>Book an Appointment</h1>
+  </section>
+
+  <section class="form-section fade-in">
+    <h2>Request an Appointment</h2>
+    <form id="appointmentForm">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" required>
+
+      <label for="date">Preferred Date</label>
+      <input type="date" id="date" required>
+
+      <label for="message">Additional Information</label>
+      <textarea id="message" rows="5"></textarea>
+
+      <button type="submit" class="btn">Submit Request</button>
+    </form>
+    <p id="appointment-result"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 WellSpring Family Clinic | All Rights Reserved</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
